@@ -21,7 +21,7 @@ FROM dbo.TBL_SC_FLEET_HIST_RAW;
 GO
 
 -- 3. Create a strict Read-Only Login and User for the AI Agent
-CREATE LOGIN USR_FDE_RO WITH PASSWORD = 'Agen@Password2026!';
+CREATE LOGIN USR_FDE_RO WITH PASSWORD = 'Agent@Password2026!';
 CREATE USER USR_FDE_RO FOR LOGIN USR_FDE_RO;
 GO
 
@@ -33,3 +33,15 @@ GO
 
 -- # About line 33 :
 -- ON SCHEMA::dbo: The dbo (Database Owner) schema is the default folder structure where your python ingestion script just dumped the TBL_SC_FLEET_HIST_RAW table. This target applies the rules to every single table or view currently inside dbo, or any tables you might add there in the future.
+
+
+
+DROP VIEW IF EXISTS FDE_VIEWS.VW_ACTIVE_FLEET;
+GO
+DROP SCHEMA IF EXISTS FDE_VIEWS;
+GO
+DROP USER IF EXISTS USR_FDE_RO;
+GO
+IF SUSER_ID('USR_FDE_RO') IS NOT NULL
+    DROP LOGIN USR_FDE_RO;
+GO
