@@ -192,7 +192,7 @@ for file_name, file_path in current_files.items():
         
     print(f"🔄 Processing updates: {file_name}...")
     cache_modified = True
-    
+
     try:
         try:
             index_client.delete(filter={"source_file": {"$eq": file_name}})
