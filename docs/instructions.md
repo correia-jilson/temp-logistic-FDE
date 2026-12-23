@@ -26,3 +26,10 @@ install ms sql by microsoft extension ==>VSC
 
 <!-- Connect to Database -->
 
+
+
+Next Phase 
+
+https://app.pinecone.io/ > get api key
+Use it in .env
+run python scripts\ingest_sop_pinecone.py
