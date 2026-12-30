@@ -12,6 +12,9 @@ The project shows how a Forward Deployed Engineer (FDE) would connect an LLM age
 
 ---
 
+<img width="676" height="593" alt="image" src="https://github.com/user-attachments/assets/43f80346-8b3f-465f-b449-c6179fc5f37e" />
+
+
 ## Architecture
 
 ```
